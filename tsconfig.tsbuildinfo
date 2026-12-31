@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/index.ts","./src/main.tsx","./src/components/codedialog.tsx","./src/components/mimeticsilhouettes.tsx","./src/components/wishbutton.tsx","./src/components/wishicons.tsx","./src/data/buttoncatalog.ts","./src/data/mimeticcatalog.ts","./src/data/wishengine.ts","./src/types/button.ts","./src/utils/sound.ts"],"version":"5.7.3"}
